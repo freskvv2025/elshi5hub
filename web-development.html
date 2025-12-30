@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إنشاء المواقع الإلكترونية | خدمات الشيخ</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body class="service-page">
+    <div id="viewport"></div>
+
+    <nav>
+        <div class="logo">
+            <img src="/logo.png" alt="Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <a href="/" style="text-decoration: none; color: inherit;">خدمات الشيخ</a>
+        </div>
+        <div class="nav-links">
+            <a href="/#home">الرئيسية</a>
+            <a href="/#services">خدماتنا</a>
+            <a href="/#about">من نحن</a>
+            <a href="/#contact">تواصل معنا</a>
+        </div>
+        <button class="btn-glow" onclick="requestService('إنشاء المواقع')">اطلب الخدمة</button>
+    </nav>
+
+    <main id="app">
+        <section class="service-detail-hero">
+            <h1 class="reveal-text">إنشاء المواقع الإلكترونية</h1>
+            <p class="reveal-text delay-1">موقعك هو واجهتك أمام العالم.. نوفر لك الوجود الرقمي الذي يليق بطموحك</p>
+        </section>
+
+        <section class="service-content-grid">
+            <div class="content-card">
+                <h2>تصميم يعكس هويتك</h2>
+                <p>
+                    الموقع الإلكتروني ليس مجرد صفحات، بل هو أداة تسويقية قوية وقناة بيع مستمرة. نحن في "خدمات الشيخ"
+                    نجمع بين الفن والتقنية لنقدم لك مواقع سريعة، جذابة، ومتوافقة مع كافة الأجهزة والمتصفحات.
+                </p>
+            </div>
+
+            <div class="content-card">
+                <h2>أنواع المواقع التي ننفذها</h2>
+                <ul class="benifits-list">
+                    <li><strong>مواقع التعريف بالشركات (Corporate):</strong> تعزيز الثقة وبناء العلامة التجارية.</li>
+                    <li><strong>المتاجر الإلكترونية (E-commerce):</strong> حلول متكاملة للبيع عبر الإنترنت مع بوابات دفع
+                        آمنة.</li>
+                    <li><strong>المدونات والمواقع الإخبارية:</strong> تجربة قراءة متميزة وسرعة فائقة في الأرشفة.</li>
+                    <li><strong>المواقع المخصصة (Custom):</strong> برمجيات خاصة تلبي احتياجات عملك الدقيقة.</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>نقاط القوة لدينا</h2>
+                <ul class="benifits-list">
+                    <li><strong>SEO صديق:</strong> تهيئة الموقع لمحركات البحث لضمان ظهورك في النتائج الأولى.</li>
+                    <li><strong>سرعة خيالية:</strong> نستخدم أحدث تقنيات الضغط والبرمجة لضمان سرعة التحميل.</li>
+                    <li><strong>تجربة مستخدم (UX):</strong> مسارات واضحة للعملاء تزيد من معدل التحويل والمبيعات.</li>
+                    <li><strong>أمان متطور:</strong> حماية كاملة ضد الهجمات السيبرانية مع شهادات SSL.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="glass-cta">
+                <h2>انطلق إلى العالم الرقمي اليوم</h2>
+                <p>احصل على موقع احترافي يضعك في الصدارة بين منافسيك.</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem;">
+                    <button class="btn-glow" onclick="requestService('إنشاء المواقع')">انشئ موقعك الآن</button>
+                    <button class="btn-glow"
+                        style="background: rgba(255,255,255,0.1); border: 1px solid var(--secondary);"
+                        onclick="window.history.back()">العودة للخلف</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="social-sidebar">
+            <a href="#" class="sidebar-item" id="wa-float" title="حدثنا على واتساب"></a>
+            <a href="#" class="sidebar-item" id="tg-float" title="تيليجرام"></a>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

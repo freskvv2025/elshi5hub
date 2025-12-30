@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خدمات الشيخ | حلول تكنولوجية رائدة</title>
+  <meta name="description"
+    content="خدمات الشيخ هي شركة رائدة في مجال خدمات الإنترنت والبنية التحتية والحلول التكنولوجية. نحن نقدم حلولاً مبتكرة لمستقبل رقمي واعد." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+</head>
+
+<body>
+  <div id="viewport"></div>
+
+  <nav>
+    <div class="logo">
+      <img src="/logo.png" alt="Logo" style="width: 45px; height: 45px; object-fit: contain;">
+      <span>خدمات الشيخ</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+    <button class="btn-glow" style="padding: 0.5rem 1.5rem; font-size: 1rem;"
+      onclick="requestService('استفسار عام')">اطلب الآن</button>
+  </nav>
+
+  <main id="app">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <h1 class="reveal-text">خدمات الشيخ</h1>
+      <p class="reveal-text delay-1">حلول تقنية متطورة لمستقبل رقمي واعد</p>
+      <div class="hero-btns reveal-text delay-2">
+        <button class="btn-glow" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">اكتشف
+          خدماتنا</button>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="stats-container">
+        <div class="stat-item">
+          <span class="stat-number">+500</span>
+          <span class="stat-label">عميل سعيد</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">+15</span>
+          <span class="stat-label">سنة خبرة</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">95%</span>
+          <span class="stat-label">نسبة رضا العملاء</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <h2 style="font-size: 3.5rem; margin-bottom: 1rem;" class="reveal-text">خدماتنا الاحترافية</h2>
+      <p style="color: var(--text-gray); margin-bottom: 4rem; font-size: 1.2rem;" class="reveal-text delay-1">نقدم باقة
+        متكاملة من الحلول الرقمية لنمو أعمالك</p>
+
+      <div class="services-grid">
+        <div class="service-card" onclick="window.location.href='/social-media-growth.html'" style="cursor: pointer;">
+          <div class="service-icon" id="internet-icon"></div>
+          <h3>تزويد المتابعين</h3>
+          <p>حلول آمنة وفعالة لزيادة المتابعين والتفاعل عبر جميع منصات التواصل الاجتماعي.</p>
+          <span class="read-more">التفاصيل ←</span>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='/app-development.html'" style="cursor: pointer;">
+          <div class="service-icon" id="app-icon"></div>
+          <h3>إنشاء التطبيقات</h3>
+          <p>تصميم وتطوير تطبيقات Android و iOS بأحدث التقنيات وأفضل تجربة مستخدم.</p>
+          <span class="read-more">التفاصيل ←</span>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='/web-development.html'" style="cursor: pointer;">
+          <div class="service-icon" id="solution-icon"></div>
+          <h3>إنشاء المواقع</h3>
+          <p>مواقع إلكترونية سريعة، متجاوبة، ومتوافقة مع محركات البحث لتعزيز وجودك الرقمي.</p>
+          <span class="read-more">التفاصيل ←</span>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='/digital-management.html'" style="cursor: pointer;">
+          <div class="service-icon" id="network-icon"></div>
+          <h3>إدارة المواقع والحسابات</h3>
+          <p>إدارة احترافية للمواقع ومنصات التواصل الاجتماعي مع صناعة محتوى إبداعي.</p>
+          <span class="read-more">التفاصيل ←</span>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='/advertising-marketing.html'" style="cursor: pointer;">
+          <div class="service-icon" id="support-icon"></div>
+          <h3>الدعاية والإعلان</h3>
+          <p>حملات إعلانية مدفوعة تستهدف الجمهور المناسب لزيادة المبيعات والانتشار.</p>
+          <span class="read-more">التفاصيل ←</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="about-content">
+        <h2>من نحن</h2>
+        <p>
+          تعد "خدمات الشيخ" شريككم الاستراتيجي في رحلة التحول الرقمي. نحن شركة متخصصة في تقديم حلول تكنولوجية متكاملة
+          تهدف إلى تمكين الأفراد والمؤسسات من الاستفادة القصوى من عصر المعلومات.
+        </p>
+        <p style="margin-top: 1rem;">
+          منذ تأسيسنا، وضعنا نصب أعيننا الالتزام بالجودة والابتكار، مما جعلنا في طليعة مزودي خدمات الإنترنت والحلول
+          التقنية في المنطقة.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2 style="font-size: 3rem; margin-bottom: 3rem;">تواصل معنا</h2>
+      <div class="contact-container">
+        <div class="contact-form">
+          <form id="contact-form-ar">
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" placeholder="أدخل اسمك هنا" required>
+            </div>
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" placeholder="example@domain.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea id="message" rows="5" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+            </div>
+            <button type="submit" class="btn-glow" style="width: 100%;">إرسال الرسالة</button>
+          </form>
+        </div>
+        <div class="contact-info"
+          style="text-align: right; display: flex; flex-direction: column; justify-content: center; gap: 2rem;">
+          <div>
+            <h4 style="color: var(--secondary); font-size: 1.5rem; margin-bottom: 0.5rem;">العنوان</h4>
+            <p>جمهورية مصر العربية، محافظة الإسكندرية</p>
+          </div>
+          <div>
+            <h4 style="color: var(--secondary); font-size: 1.5rem; margin-bottom: 0.5rem;">ساعات العمل</h4>
+            <p>السبت - الخميس: 9:00 صباحاً - 9:00 مساءً</p>
+          </div>
+          <div>
+            <h4 style="color: var(--secondary); font-size: 1.5rem; margin-bottom: 0.5rem;">اتصل بنا</h4>
+            <p>01221640301</p>
+            <p>Freskvv.servisec@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      style="padding: 4rem 2rem; border-top: 1px solid var(--glass-border); text-align: center; color: var(--text-gray); background: rgba(0,0,0,0.3);">
+      <div class="footer-socials" style="margin-bottom: 2rem; display: flex; justify-content: center; gap: 1.5rem;">
+        <a href="https://instagram.com/elshi5hub" target="_blank" class="social-btn" id="ig-link" title="انستجرام"></a>
+        <a href="https://wa.me/201221640301" target="_blank" class="social-btn" id="wa-link" title="واتساب"></a>
+        <a href="https://t.me/elshi5hub" target="_blank" class="social-btn" id="tg-link" title="تيليجرام"></a>
+      </div>
+      <p style="font-size: 1.1rem;">جميع الحقوق محفوظة &copy; 2024 خدمات الشيخ</p>
+      <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.7;">CEO Fares Elsheikh</p>
+    </footer>
+
+    <!-- Floating Social Sidebar -->
+    <div class="social-sidebar">
+      <a href="#" class="sidebar-item" id="wa-float" title="حدثنا على واتساب"></a>
+      <a href="#" class="sidebar-item" id="tg-float" title="تيليجرام"></a>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

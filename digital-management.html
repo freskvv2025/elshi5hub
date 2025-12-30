@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إدارة المواقع والحسابات | خدمات الشيخ</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body class="service-page">
+    <div id="viewport"></div>
+
+    <nav>
+        <div class="logo">
+            <img src="/logo.png" alt="Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <a href="/" style="text-decoration: none; color: inherit;">خدمات الشيخ</a>
+        </div>
+        <div class="nav-links">
+            <a href="/#home">الرئيسية</a>
+            <a href="/#services">خدماتنا</a>
+            <a href="/#about">من نحن</a>
+            <a href="/#contact">تواصل معنا</a>
+        </div>
+        <button class="btn-glow" onclick="requestService('إدارة المواقع والحسابات')">اطلب الخدمة</button>
+    </nav>
+
+    <main id="app">
+        <section class="service-detail-hero">
+            <h1 class="reveal-text">إدارة المواقع ومنصات التواصل</h1>
+            <p class="reveal-text delay-1">تفرغ لتطوير أعمالك واترك مهمة إدارة حضورك الرقمي لفريقنا المتخصص</p>
+        </section>
+
+        <section class="service-content-grid">
+            <div class="content-card">
+                <h2>حضور رقمي مستمر ومتألق</h2>
+                <p>
+                    الاستمرارية هي مفتاح النجاح الرقمي. في "خدمات الشيخ"، نقدم خدمة شاملة لإدارة مواقعكم وحساباتكم
+                    بطريقة مهنية تضمن بقاءكم على تواصل دائم مع جمهوركم وبناء علاقة ثقة طويلة الأمد.
+                </p>
+            </div>
+
+            <div class="content-card">
+                <h2>ماذا تشمل الخدمة؟</h2>
+                <ul class="benifits-list">
+                    <li><strong>إدارة المواقع:</strong> تحديث المحتوى، متابعة الأداء، وإجراء نسخ احتياطي دوري.</li>
+                    <li><strong>إدارة منصات التواصل:</strong> إدارة حسابات (Instagram, TikTok, X) والرد على الاستفسارات.
+                    </li>
+                    <li><strong>صناعة المحتوى:</strong> كتابة نصوص إبداعية، تصميم صور وفيديوهات تتناسب مع هويتك.</li>
+                    <li><strong>جدولة وتنظيم:</strong> نشر المحتوى في الأوقات الأكثر تفاعلاً لضمان أقصى وصول.</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>القيمة المضافة لأعمالكم</h2>
+                <p>
+                    من خلال خدماتنا، ستحصل على تحليل دوري للأداء لمعرفة نقاط القوة وتحسين النتائج. نحن نساعدك في بناء
+                    مجتمع حول علامتك التجارية، مما يزيد من الولاء ويحول المتابعين إلى عملاء دائمين.
+                </p>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="glass-cta">
+                <h2>اجعل حضورك الرقمي نابضاً بالحياة</h2>
+                <p>اتصل بنا اليوم لنضع خطة إدارة متكاملة تناسب طموحاتك.</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem;">
+                    <button class="btn-glow" onclick="requestService('إدارة المواقع والحسابات')">استشرنا الآن</button>
+                    <button class="btn-glow"
+                        style="background: rgba(255,255,255,0.1); border: 1px solid var(--secondary);"
+                        onclick="window.history.back()">العودة للخلف</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="social-sidebar">
+            <a href="#" class="sidebar-item" id="wa-float" title="حدثنا على واتساب"></a>
+            <a href="#" class="sidebar-item" id="tg-float" title="تيليجرام"></a>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

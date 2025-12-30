@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدعاية والإعلان | خدمات الشيخ</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body class="service-page">
+    <div id="viewport"></div>
+
+    <nav>
+        <div class="logo">
+            <img src="/logo.png" alt="Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <a href="/" style="text-decoration: none; color: inherit;">خدمات الشيخ</a>
+        </div>
+        <div class="nav-links">
+            <a href="/#home">الرئيسية</a>
+            <a href="/#services">خدماتنا</a>
+            <a href="/#about">من نحن</a>
+            <a href="/#contact">تواصل معنا</a>
+        </div>
+        <button class="btn-glow" onclick="requestService('الدعاية والإعلان')">اطلب الخدمة</button>
+    </nav>
+
+    <main id="app">
+        <section class="service-detail-hero">
+            <h1 class="reveal-text">خدمة الدعاية والإعلان</h1>
+            <p class="reveal-text delay-1">حملات إعلانية ذكية تستهدف الجمهور الصحيح وتحقق أعلى عائد على الاستثمار</p>
+        </section>
+
+        <section class="service-content-grid">
+            <div class="content-card">
+                <h2>وصول يتجاوز التوقعات</h2>
+                <p>
+                    الإعلان ليس مجرد صرف للميزانية، بل هو فن اختيار الرسالة الصحيحة في الوقت المناسب للشخص المناسب. في
+                    "خدمات الشيخ"، نعتمد المنهج العلمي في إدارة الحملات الإعلانية المدفوعة لضمان تحويل كل ريال مستثمر
+                    إلى نتائج ملموسة.
+                </p>
+            </div>
+
+            <div class="content-card">
+                <h2>المنصات التي نستهدفها</h2>
+                <ul class="benifits-list">
+                    <li><strong>Google Ads:</strong> للوصول إلى العملاء الذين يبحثون عن خدمتك بدقة.</li>
+                    <li><strong>Meta Ads (FB/IG):</strong> لبناء الوعي بالعلامة التجارية وزيادة التفاعل.</li>
+                    <li><strong>TikTok & Snapchat:</strong> للوصول إلى الجمهور الشاب بطريقة إبداعية.</li>
+                    <li><strong>YouTube:</strong> تعزيز الحضور عبر المحتوى المرئي الأكثر تأثيراً.</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>مميزاتنا في إدارة الإعلانات</h2>
+                <ul class="benifits-list">
+                    <li><strong>استهداف دقيق:</strong> حسب الاهتمامات، العمر، الموقع الجغرافي، والسلوك الشرائي.</li>
+                    <li><strong>إدارة ذكية للميزانيات:</strong> تحسين الكلفة مقابل النقرة (CPC) لضمان أفضل سعر.</li>
+                    <li><strong>تقارير شفافة:</strong> تقارير دورية توضح عدد الوصول، النقرات، ومعدل التحويل.</li>
+                    <li><strong>إبداع في المحتوى:</strong> تصميم إعلانات تجذب الانتباه وتحفز على اتخاذ إجراء.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="glass-cta">
+                <h2>اضاعف مبيعاتك اليوم</h2>
+                <p>دعنا نخطط لحملتك الإعلانية القادمة ونحقق أهدافك التسويقية سوياً.</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem;">
+                    <button class="btn-glow" onclick="requestService('الدعاية والإعلان')">ابدأ حملتك الإعلانية</button>
+                    <button class="btn-glow"
+                        style="background: rgba(255,255,255,0.1); border: 1px solid var(--secondary);"
+                        onclick="window.history.back()">العودة للخلف</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="social-sidebar">
+            <a href="#" class="sidebar-item" id="wa-float" title="حدثنا على واتساب"></a>
+            <a href="#" class="sidebar-item" id="tg-float" title="تيليجرام"></a>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

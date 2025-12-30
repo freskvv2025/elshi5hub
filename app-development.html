@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إنشاء التطبيقات | خدمات الشيخ</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body class="service-page">
+    <div id="viewport"></div>
+
+    <nav>
+        <div class="logo">
+            <img src="/logo.png" alt="Logo" style="width: 45px; height: 45px; object-fit: contain;">
+            <a href="/" style="text-decoration: none; color: inherit;">خدمات الشيخ</a>
+        </div>
+        <div class="nav-links">
+            <a href="/#home">الرئيسية</a>
+            <a href="/#services">خدماتنا</a>
+            <a href="/#about">من نحن</a>
+            <a href="/#contact">تواصل معنا</a>
+        </div>
+        <button class="btn-glow" onclick="requestService('إنشاء التطبيقات')">اطلب الخدمة</button>
+    </nav>
+
+    <main id="app">
+        <section class="service-detail-hero">
+            <h1 class="reveal-text">خدمة إنشاء التطبيقات</h1>
+            <p class="reveal-text delay-1">نحوّل أفكارك المبتكرة إلى تطبيقات ذكية تعمل بنجاح على Android و iOS</p>
+        </section>
+
+        <section class="service-content-grid">
+            <div class="content-card">
+                <h2>ابتكار يتجاوز الحدود</h2>
+                <p>
+                    في عصر الهواتف الذكية، تطبيقك هو واجهتك الدائمة في جيب عميلك. نحن في "خدمات الشيخ" لا نقوم فقط
+                    بكتابة الأكواد، بل نصمم تجارب مستخدم (UX) فريدة واجهات (UI) عصرية تجذب الأنظار وتسهل الاستخدام.
+                </p>
+            </div>
+
+            <div class="content-card">
+                <h2>مراحل تنفيذ المشروع</h2>
+                <ul class="benifits-list">
+                    <li><strong>التخطيط والدراسة:</strong> تحليل الفكرة وتحديد المتطلبات التقنية والجمهور المستهدف.</li>
+                    <li><strong>التصميم (UI/UX):</strong> بناء نماذج أولية تركز على سهولة التنقل وجمال التصميم.</li>
+                    <li><strong>التطوير والبرمجة:</strong> استخدام أحدث التقنيات لضمان أداء عالي وسرعة استجابة فائقة.
+                    </li>
+                    <li><strong>الاختبار والإطلاق:</strong> تجربة مكثفة للتطبيق قبل الرفع على المتاجر (App Store & Play
+                        Store).</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>مميزات الخدمة</h2>
+                <ul class="benifits-list">
+                    <li>دعم كامل لجميع مقاسات الشاشات والأجهزة الحديثة.</li>
+                    <li>لوحة تحكم سهلة لإدارة محتوى التطبيق.</li>
+                    <li>تكامل مع أنظمة الدفع، خرائط Google، وخدمات الإشعارات.</li>
+                    <li>دعم فني وتحديثات دورية لضمان استمرارية النجاح.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="glass-cta">
+                <h2>لديك فكرة تطبيق مذهلة؟</h2>
+                <p>دعنا نساعدك في تحويلها إلى واقع ملموس يحقق أهدافك.</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem;">
+                    <button class="btn-glow" onclick="requestService('إنشاء التطبيقات')">ابدأ مشروعك الآن</button>
+                    <button class="btn-glow"
+                        style="background: rgba(255,255,255,0.1); border: 1px solid var(--secondary);"
+                        onclick="window.history.back()">العودة للخلف</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="social-sidebar">
+            <a href="#" class="sidebar-item" id="wa-float" title="حدثنا على واتساب"></a>
+            <a href="#" class="sidebar-item" id="tg-float" title="تيليجرام"></a>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
